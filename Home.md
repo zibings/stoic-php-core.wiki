@@ -10,7 +10,10 @@ Just a random clipping of notes from discussion(s).
   * [ ] @c-butcher
   * [X] @AndyM84
 * EnumHelper
-  * [ ] @c-butcher
+  * [X] @c-butcher
+  * [X] @AndyM84
+* Logger
+  * [X] @c-butcher
   * [X] @AndyM84
 
 ## ~~Utils Package (12/12/2017)~~ [DONE]
