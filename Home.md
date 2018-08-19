@@ -3,6 +3,8 @@ Just a random clipping of notes from discussion(s).
 
 ## Things to Import from ZtcBaseAdmin (08/18/2018)
 * ~~ReturnHelper~~
+  * [X] @c-butcher
+  * [X] @AndyM84
 * StringHelper
   * [ ] @c-butcher
   * [X] @AndyM84
